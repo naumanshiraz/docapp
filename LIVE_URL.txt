@@ -1,0 +1,5 @@
+Live deployment: <paste your deployed URL here, e.g. https://your-app.onrender.com>
+
+Demo accounts:
+  alice@example.com / password123
+  bob@example.com / password123
